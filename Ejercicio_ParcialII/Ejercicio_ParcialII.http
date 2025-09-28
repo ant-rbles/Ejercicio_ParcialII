@@ -1,0 +1,6 @@
+@Ejercicio_ParcialII_HostAddress = http://localhost:5208
+
+GET {{Ejercicio_ParcialII_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
